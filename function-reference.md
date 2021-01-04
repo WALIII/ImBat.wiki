@@ -3,8 +3,7 @@
 
 ```
 >> ImBat_BatchExtract; % Wrapper for all pre-processing. Contains ImBat_Start.m
-```
-```
+
 >> ImBat_Start; % Wrapper for motion correction, and automated ROI extraction
 ```
 
