@@ -25,20 +25,37 @@ Individual function reference
 
 ## Pre-Processing
 
-data that is currently contained in folder with the structure
+Once the preprocessing is complete, all data will be contained in folder with the structure
 
 [animal prefix][date of recording]
 
 for example: 
+```
+za190528
+```
 
-za201003
+The standard data format follows:
+za190528/ *.mov *.track files
+za190528/extracted/ *.[session folders] *.track files % session is usually 'fly' or 'rest'
+za190528/extracted/[session] .*tifs .*mats 
+
+
+
+Now that the data has been extracted into .mat and .tif files, the next step is to motion correct, and extract regions of interest ( ROIs). This can be run multiple times- a new folder will be created with each extraction
+
+```
+% example:
+za190528/extracted/Zack_190528_fly-1_extraction/processed_2020_02_28__1010/
+```
+
+## Multi-Day data aggregation
 
 to aggregate data for specific animals, run:
 
 ```
 [ROI_Data] = ImBat_MultiDayAnalysis([animal prefix]); % animal prefix could be: 'za'
 ```
-This will create a folder called 'Processed' on your desktop. 
+This will create a folder called 'Processed' on your desktop, and will pull data from the most recent extraction for all [animal prefix] sessions in your current directory. 
 
 
 Next, Open the 'Processed' folder. Load in the following data:
