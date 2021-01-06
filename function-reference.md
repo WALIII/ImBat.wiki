@@ -35,10 +35,11 @@ za190528
 ```
 
 The standard data format follows:
+```
 za190528/ *.mov *.track files
 za190528/extracted/ *.[session folders] *.track files % session is usually 'fly' or 'rest'
 za190528/extracted/[session] .*tifs .*mats 
-
+```
 
 
 Now that the data has been extracted into .mat and .tif files, the next step is to motion correct, and extract regions of interest ( ROIs). This can be run multiple times- a new folder will be created with each extraction
