@@ -36,9 +36,9 @@ za190528
 
 The standard data format follows:
 ```
-za190528/ *.mov *.track files
-za190528/extracted/ *.[session folders] *.track files % session is usually 'fly' or 'rest'
-za190528/extracted/[session] .*tifs .*mats 
+za190528/ *.mov; *.track files
+za190528/extracted/  *.[session folders]; *.track files       % session is usually 'fly' or 'rest'
+za190528/extracted/[session] .*tifs; .*mats 
 ```
 
 
