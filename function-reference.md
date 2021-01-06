@@ -42,11 +42,12 @@ This will create a folder called 'Processed' on your desktop.
 
 
 Next, Open the 'Processed' folder. Load in the following data:
+```
 % 1. ROI_Data
 % 2. master_track_file
 % 3. cell_registered_struct
 % 4. aligned_data_struct
-
+```
 
 Run the Following functions to aggregate data across days:
 ```
