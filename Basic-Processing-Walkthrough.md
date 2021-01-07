@@ -16,6 +16,7 @@ Individual function reference
 
 
 
+
 ## Initial Extraction
 
 ```
@@ -80,4 +81,13 @@ flightPaths = ImBat_GroupFlights(ROI_Data,'mtf',master_track_file,'dist',1.2);  
 
 ```
 
-### Within-day Analysis 
+### Analysis Function Reference
+
+Plot Max Projections across days:
+```
+% labeled dff projections:
+days2use = 12:15; % days to use
+cells2use = [123,125,105,113,46,100,146,109,139]; % ROIs to use
+>> ImBat_PlotTrackedMasks(ROI_Data,CombinedROI,cell_registered_struct,days2use,cells2use);
+```
+
