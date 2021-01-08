@@ -91,3 +91,7 @@ cells2use = [123,125,105,113,46,100,146,109,139]; % ROIs to use
 >> ImBat_PlotTrackedMasks(ROI_Data,CombinedROI,cell_registered_struct,days2use,cells2use);
 ```
 
+Plot Stored Df/f Images:
+```
+>> ImBat_PlotStoredDff(ROI_Data)
+```
