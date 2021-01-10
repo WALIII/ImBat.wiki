@@ -95,3 +95,10 @@ Plot Stored Df/f Images:
 ```
 >> ImBat_PlotStoredDff(ROI_Data)
 ```
+
+Display Flight-Aligned ROI data:
+
+```
+% Plot ROIs aligned to Flights:
+>>ImBat_PlotAlignedROIs(FlightAlignedROI,ROI_Data);
+```
