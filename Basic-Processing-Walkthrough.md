@@ -99,6 +99,10 @@ Plot Stored Df/f Images:
 Display Flight-Aligned ROI data:
 
 ```
+% Align Flight data to the top 3 flight clusters:
+for flight_cluster = 1:3;
+[FlightAlignedROI{flight_cluster}] = ImBat_Align_FC(CombinedROI,flightPaths,flight_cluster+1);
+
 % Plot ROIs aligned to Flights:
->>ImBat_PlotAlignedROIs(FlightAlignedROI,ROI_Data);
+>>ImBat_PlotAlignedROIs(FlightAlignedROI{1},ROI_Data);
 ```
