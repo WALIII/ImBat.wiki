@@ -105,5 +105,5 @@ Display Flight-Aligned ROI data:
   end 
 
 % Plot ROIs aligned to Flights:
->> ImBat_PlotAlignedROIs(FlightAlignedROI{1},ROI_Data);
+>> ImBat_PlotAlignedROIs(FlightAlignedROI{1},ROI_Data,);
 ```
