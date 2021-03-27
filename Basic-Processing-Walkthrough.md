@@ -68,6 +68,11 @@ Next, Open the 'Processed' folder. Load in the following data:
 % 4. aligned_data_struct
 ```
 
+Next, check the quality of the extraction:
+
+```
+[Extraction_Metadata] = ImBat_PreCheck(ROI_Data);
+```
 Run the Following functions to aggregate data across days:
 ```
 % Concatonate/Cluster data across days
