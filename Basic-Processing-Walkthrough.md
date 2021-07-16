@@ -52,7 +52,7 @@ za190528/extracted/Zack_190528_fly-1_extraction/processed_2020_02_28__1010/
 
 ## Multi-Day data aggregation
 
-to aggregate data for specific animals, run:
+to aggregate data for specific animals, run the following in the parent folder that contains all processed folders:
 
 ```
 [ROI_Data] = ImBat_MultiDayAnalysis([animal prefix]); % animal prefix could be: 'za'
