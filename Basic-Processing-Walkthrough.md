@@ -7,6 +7,8 @@
 >> ImBat_Start; % Wrapper for motion correction, and automated ROI extraction
 
 >> ImBat_FTP_Process; % use FTP to load one folder at a time. Must set RAID address
+
+>> c3d_BatchExtract; % batch extraction of c3d files (behavioral tracking) 
 ```
 
 
@@ -42,6 +44,11 @@ za190528/extracted/  *.[session folders]; *.track files       % session is usual
 za190528/extracted/[session] .*tifs; .*mats 
 ```
 
+Next step is to unpack the c3d tracking file, which should be run in the parent directory containing your [animal prefix][date of recording] folders:
+
+```
+>> c3d_BatchExtract; % this will run through each animal folder and extract tracking data
+```
 
 Now that the data has been extracted into .mat and .tif files, the next step is to motion correct, and extract regions of interest ( ROIs). This can be run multiple times- a new folder will be created with each extraction
 
