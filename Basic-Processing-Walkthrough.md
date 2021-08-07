@@ -44,14 +44,27 @@ za190528/extracted/  *.[session folders]; *.track files       % session is usual
 za190528/extracted/[session] .*tifs; .*mats 
 ```
 
-Next step is to unpack the c3d tracking file, which should be run in the parent directory containing your [animal prefix][date of recording] folders:
+Next step is to unpack the c3d tracking file, which should be run in the parent directory ( i.e. contains: za20190530, za20190529, za20190528 )
 
 ```
 >> c3d_BatchExtract; % this will run through each animal folder and extract tracking data
 ```
 
-Now that the data has been extracted into .mat and .tif files, the next step is to motion correct, and extract regions of interest ( ROIs). This can be run multiple times- a new folder will be created with each extraction
+Now that the data has been extracted into .mat and .tif files, the next step is to motion correct, and extract regions of interest ( ROIs). 
 
+
+For a single data folder, run:
+```
+>> ImBat_Start; % To run for a single day, run this in the animal folder
+```
+
+Alternatively, to extract many data folders at once:
+```
+>> ImBat_BatchExtract; % runs ImBat_Start across directory of animal folders 
+```
+
+
+This can be run multiple times- a new folder will be created with each extraction. 
 ```
 % example:
 za190528/extracted/Zack_190528_fly-1_extraction/processed_2020_02_28__1010/
